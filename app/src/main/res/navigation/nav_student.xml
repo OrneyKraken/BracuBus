@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_student"
+    app:startDestination="@id/browseRoutesFragment">
+
+    <fragment
+        android:id="@+id/browseRoutesFragment"
+        android:name="com.example.bracubus.view.fragment.student.BrowseRoutesFragment"
+        android:label="@string/browse"
+        tools:layout="@layout/fragment_browse_routes" />
+
+    <fragment
+        android:id="@+id/tripTimetableFragment"
+        android:name="com.example.bracubus.view.fragment.student.TripTimetableFragment"
+        android:label="@string/timetable"
+        tools:layout="@layout/fragment_trip_timetable">
+        <argument
+            android:name="routeId"
+            app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/announcementsFragment"
+        android:name="com.example.bracubus.view.fragment.student.AnnouncementsFragment"
+        android:label="@string/announcements"
+        tools:layout="@layout/fragment_announcements" />
+
+    <fragment
+        android:id="@+id/myBookingsFragment"
+        android:name="com.example.bracubus.view.fragment.student.MyBookingsFragment"
+        android:label="@string/my_bookings"
+        tools:layout="@layout/fragment_my_bookings" />
+
+    <!-- New: Send Emergency -->
+    <fragment
+        android:id="@+id/sendEmergencyFragment"
+        android:name="com.example.bracubus.view.fragment.student.SendEmergencyFragment"
+        android:label="@string/send_emergency"
+        tools:layout="@layout/fragment_send_emergency" />
+</navigation>

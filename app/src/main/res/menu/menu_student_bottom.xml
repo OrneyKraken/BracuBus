@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/browseRoutesFragment"
+        android:icon="@android:drawable/ic_menu_view"
+        android:title="@string/browse"
+        android:contentDescription="@string/browse" />
+
+    <item
+        android:id="@+id/tripTimetableFragment"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="@string/timetable"
+        android:contentDescription="@string/timetable" />
+
+    <item
+        android:id="@+id/announcementsFragment"
+        android:icon="@android:drawable/ic_menu_info_details"
+        android:title="@string/announcements"
+        android:contentDescription="@string/announcements" />
+
+    <item
+        android:id="@+id/myBookingsFragment"
+        android:icon="@android:drawable/ic_menu_agenda"
+        android:title="@string/my_bookings"
+        android:contentDescription="@string/my_bookings" />
+</menu>

@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- App theme MUST inherit from an AppCompat descendant -->
+    <style name="Theme.Bracubus" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- (optional) your tweaks -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>

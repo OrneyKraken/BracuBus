@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App -->
+    <string name="app_name">BracuBus</string>
+
+    <!-- Emergency (student) -->
+    <string name="send_emergency">Send Emergency</string>
+    <string name="emergency_title">Send Emergency</string>
+    <string name="emergency_subtitle">Tell us what\'s happening. Optional: include Route ID and Stop ID.</string>
+    <string name="message_required">Message (required)</string>
+    <string name="route_id_optional">Route ID (optional)</string>
+    <string name="stop_id_optional">Stop ID (optional)</string>
+    <string name="emergency_sent">Emergency sent!</string>
+    <string name="must_sign_in">You must be signed in.</string>
+    <string name="emergency_please_describe">Please describe the emergency.</string>
+
+    <!-- Emergency (admin inbox) -->
+    <string name="no_emergencies">No emergencies</string>
+    <string name="resolved">Resolved</string>
+
+    <!-- Navigation labels -->
+    <string name="routes">Routes</string>
+    <string name="trips">Trips</string>
+    <string name="post">Post</string>
+    <string name="inbox">Inbox</string>
+    <string name="browse">Browse</string>
+    <string name="timetable">Timetable</string>
+    <string name="announcements">Announcements</string>
+    <string name="my_bookings">My Bookings</string>
+    <string name="student_dashboard">Student</string>
+    <string name="admin_dashboard">Admin</string>
+    <string name="sign_out">Sign out</string>
+    <string name="signed_out">Signed out</string>
+    <string name="cancel">Cancel</string>
+    <string name="bus">Bus</string>
+    <string name="seat">seat</string>
+    <string name="seats">seats</string>
+    <string name="no_bookings">No bookings yet</string>
+    <string name="auth_subtitle">Welcome back. Sign in or create a new account.</string>
+    <string name="sign_in">Sign in</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm password</string>
+    <string name="full_name">Full name</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="reset_sent">Password reset email sent.</string>
+    <string name="enter_email_first">Please enter a valid email first.</string>
+    <string name="invalid_email">Enter a valid email</string>
+    <string name="password_min">At least 6 characters</string>
+    <string name="password_mismatch">Passwords don;t match</string>
+    <string name="name_required">Enter your name</string>
+</resources>

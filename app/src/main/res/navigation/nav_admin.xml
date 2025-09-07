@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_admin"
+    app:startDestination="@id/manageRoutesFragment">
+
+    <fragment
+        android:id="@+id/manageRoutesFragment"
+        android:name="com.example.bracubus.view.fragment.admin.ManageRoutesFragment"
+        android:label="@string/routes"
+        tools:layout="@layout/fragment_manage_routes" />
+
+    <fragment
+        android:id="@+id/manageTripsFragment"
+        android:name="com.example.bracubus.view.fragment.admin.ManageTripsFragment"
+        android:label="@string/trips"
+        tools:layout="@layout/fragment_manage_trips" />
+
+    <fragment
+        android:id="@+id/postAnnouncementFragment"
+        android:name="com.example.bracubus.view.fragment.admin.PostAnnouncementFragment"
+        android:label="@string/announcements"
+        tools:layout="@layout/fragment_post_announcement" />
+
+    <fragment
+        android:id="@+id/emergencyInboxFragment"
+        android:name="com.example.bracubus.view.fragment.admin.EmergencyInboxFragment"
+        android:label="@string/inbox"
+        tools:layout="@layout/fragment_emergency_inbox" />
+</navigation>
